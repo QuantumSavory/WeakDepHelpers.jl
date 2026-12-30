@@ -1,0 +1,5 @@
+In this dedicated WeakDepHelpers.jl worktree, edit only .entire/settings.json for the public Entire integration pilot. Replace the project telemetry setting (already configured locally) with an explicit strategy_options.push_sessions set to true. Preserve the other settings. Keep the existing JSON style. Verify valid JSON and that checkpoint storage still uses git-refs. Do not commit, push, delegate, access other files, or use the network. Keep your reply short.
+
+---
+
+Now add a short section titled Contributing with Codex to the end of README.md only. Tell contributors that Entire is optional and that with Entire enabled, git push can publish Codex prompts, responses, and tool output to this public GitHub repository. Include the local opt-out command entire configure --local --skip-push-sessions before pushing and link to https://docs.entire.com/guides/checkpoints/keep-checkpoints-local . Keep it to one short paragraph. Do not commit, push, delegate, access other files, or use the network.
