@@ -24,3 +24,10 @@ end
 
 @declare_method_is_in_extension WEAKDEP_METHOD_ERROR_HINTS fancy_function (:FancyDep,) "Implemented in an extension requiring FancyDep.jl."
 ```
+
+## Contributing with Codex
+
+Entire is optional. With Entire enabled, `git push` can publish Codex prompts,
+responses, and tool output to this public GitHub repository. To
+[keep checkpoints local](https://docs.entire.com/guides/checkpoints/keep-checkpoints-local),
+run `entire configure --local --skip-push-sessions` before pushing.
