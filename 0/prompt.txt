@@ -1,0 +1,5 @@
+User request:
+
+now that we have documented not using custom hooks, could you clean up any PRs that you have made that still have such custom hooks (e.g. the WeakDepHelpers PR)? Then let me know what outstanding PRs we have to look at
+
+Your part of this task is confined to the new dedicated worktree for QuantumSavory/WeakDepHelpers.jl PR #19. I have already removed the repository-specific .codex/hooks.json, .entire/.gitignore and .entire/settings.json. Leave those removals as they are. Check status, then restore only README.md from origin/master to remove the obsolete recording instructions. Verify the README matches the base and the caller .github/workflows/entire.yml is unchanged. No network, staging, commits, subagents or other edits. Report the result in one sentence. I am handling the PR audit and update.
