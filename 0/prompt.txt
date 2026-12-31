@@ -1,0 +1,1 @@
+I do not like this. We should still have JET tests (if they are missing from the test runner, that is a problem). See how they are done in QuantumSavory.jl and do them the same way. Convert the test runner to ParallelTestRunner.jl in a style as-close-as-possible to the one in QuantumSavory.jl if necessary
