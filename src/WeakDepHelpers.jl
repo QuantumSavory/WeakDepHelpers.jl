@@ -25,8 +25,9 @@ end
 
 function Base.showerror(io::IO, e::WeakDepMissingError)
     hl_name = highlight(string(e.name))
-    hl_deps = highlight(join(string.(e.deps), ", "))
-    hl_import_deps = highlight(string("import ", join(e.deps, ", ")))
+    deps = join(e.deps, ", ")
+    hl_deps = highlight(deps)
+    hl_import_deps = highlight(string("import ", deps))
     print(io, styled"{info:`$(hl_name)` depends on the package(s) `$(hl_deps)` but you have not installed or imported them yet. Immediately after an `$(hl_import_deps)`, `$(hl_name)` will be available.}")
 end
 
